@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO: título e descrição que aparecem no Google ===== -->
+<title>Ateliê Flor de Sal | Bolos artesanais sob encomenda</title>
+<meta name="description" content="Bolos artesanais feitos com ingredientes frescos, sob encomenda para aniversários, casamentos e eventos.">
+
+<!-- ===== Texto que aparece quando o link é compartilhado no WhatsApp ===== -->
+<meta property="og:title" content="Ateliê Flor de Sal | Bolos artesanais">
+<meta property="og:description" content="Encomende seu bolo artesanal para aniversários e eventos.">
+<meta property="og:type" content="website">
+
+<style>
+  :root{
+    --bg:#fbf7f2; --ink:#2b2420; --muted:#6f645c; --accent:#b4572e; --accent-dark:#8f4222;
+    --card:#ffffff; --line:#e9e0d6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia, "Times New Roman", serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{padding:20px 0;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:1.25rem;font-weight:bold;letter-spacing:.02em}
+  .logo span{color:var(--accent)}
+  nav a{color:var(--ink);text-decoration:none;font-family:system-ui,sans-serif;font-size:.95rem}
+
+  .hero{padding:80px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.15;margin-bottom:18px}
+  .hero p{font-family:system-ui,sans-serif;color:var(--muted);font-size:1.1rem;margin-bottom:28px}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-family:system-ui,sans-serif;font-weight:600;
+       padding:14px 28px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+  .btn:hover{background:var(--accent-dark)}
+  .hero-art{aspect-ratio:1/1;border-radius:24px;background:
+      radial-gradient(circle at 30% 30%,#f3d9c4 0 18%,transparent 19%),
+      radial-gradient(circle at 70% 65%,#e7b99a 0 22%,transparent 23%),
+      linear-gradient(135deg,#f6e6d8,#ecc9ae);display:flex;align-items:center;justify-content:center;
+      font-size:5rem}
+
+  section{padding:64px 0}
+  h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:28px;text-align:center}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+  .card h3{margin-bottom:8px;font-size:1.2rem}
+  .card p{font-family:system-ui,sans-serif;color:var(--muted);font-size:.98rem}
+
+  .form-box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:40px;max-width:560px;margin:0 auto}
+  .form-box p.sub{font-family:system-ui,sans-serif;color:var(--muted);text-align:center;margin:-16px 0 24px}
+  label{display:block;font-family:system-ui,sans-serif;font-size:.9rem;font-weight:600;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;
+       font:inherit;font-family:system-ui,sans-serif;margin-bottom:16px;background:#fff}
+  .form-box .btn{width:100%}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;font-family:system-ui,sans-serif;color:var(--muted);font-size:.9rem;text-align:center}
+
+  /* Botão flutuante do WhatsApp */
+  .whats{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#25d366;
+         display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:50}
+  .whats svg{width:30px;height:30px;fill:#fff}
+
+  /* Banner de cookies (LGPD) */
+  .cookie{position:fixed;left:20px;right:20px;bottom:20px;max-width:640px;margin:0 auto;background:var(--ink);color:#fff;
+          border-radius:14px;padding:18px 20px;font-family:system-ui,sans-serif;font-size:.92rem;z-index:60;
+          display:none;gap:14px;align-items:center;flex-wrap:wrap}
+  .cookie p{flex:1 1 260px}
+  .cookie button{border:0;border-radius:999px;padding:10px 18px;font-weight:600;cursor:pointer;font:inherit}
+  .cookie .ok{background:var(--accent);color:#fff}
+  .cookie .no{background:transparent;color:#fff;border:1px solid #fff6}
+
+  @media (max-width:760px){
+    .hero{padding:48px 0}
+    .hero .wrap{grid-template-columns:1fr}
+    .hero-art{max-width:320px;margin:0 auto;font-size:4rem}
+    .cards{grid-template-columns:1fr}
+    .form-box{padding:28px 20px}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Ateliê <span>Flor de Sal</span></div>
+    <nav><a href="#encomenda">Fazer encomenda</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Bolos artesanais que viram o centro da festa</h1>
+        <p>Feitos à mão, com ingredientes frescos e sabores pensados para o seu evento. Encomendas com 5 dias de antecedência.</p>
+        <a href="#encomenda" class="btn" id="cta-hero">Quero meu orçamento</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">🎂</div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Por que encomendar com a gente</h2>
+      <div class="cards">
+        <div class="card"><h3>Ingredientes frescos</h3><p>Nada de massa pronta: manteiga, ovos e frutas da estação em cada receita.</p></div>
+        <div class="card"><h3>Do seu jeito</h3><p>Sabor, recheio e decoração escolhidos junto com você, sem cardápio engessado.</p></div>
+        <div class="card"><h3>Entrega cuidadosa</h3><p>Levamos até o local do evento, montado e pronto para a foto.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="encomenda">
+    <div class="wrap">
+      <div class="form-box">
+        <h2>Peça seu orçamento</h2>
+        <p class="sub">Ao enviar, abrimos uma conversa no WhatsApp com seu pedido já escrito.</p>
+
+        <!-- ===== Formulário: monta a mensagem e abre o WhatsApp ===== -->
+        <form id="form-orcamento">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" required>
+
+          <label for="evento">Tipo de evento</label>
+          <select id="evento" name="evento">
+            <option>Aniversário</option>
+            <option>Casamento</option>
+            <option>Corporativo</option>
+            <option>Outro</option>
+          </select>
+
+          <label for="data">Data do evento</label>
+          <input id="data" name="data" type="date">
+
+          <label for="mensagem">Conte um pouco do que você imagina</label>
+          <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+          <button type="submit" class="btn">Enviar pedido pelo WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© Ateliê Flor de Sal — página de teste</div>
+</footer>
+
+<!-- ===== Botão flutuante do WhatsApp (o número é definido lá embaixo, em WHATSAPP) ===== -->
+<a class="whats" id="cta-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<!-- ===== Banner de cookies (LGPD) ===== -->
+<div class="cookie" id="cookie">
+  <p>Usamos cookies para medir visitas e melhorar nossos anúncios. Você aceita?</p>
+  <button class="no" id="cookie-no">Recusar</button>
+  <button class="ok" id="cookie-ok">Aceitar</button>
+</div>
+
+<script>
+  /* =========================================================
+     CONFIGURAÇÕES — só mexa nestas duas linhas
+     ========================================================= */
+
+  /* 1) ID do Google Analytics 4 (ex.: G-ABC123XYZ).
+        Enquanto estiver G-XXXXXXXXXX, nada é enviado ao Google. */
+  var GA_ID = 'G-XXXXXXXXXX';
+
+  /* 2) Número do WhatsApp: 55 + DDD + número, só dígitos (ex.: 5571999998888) */
+  var WHATSAPP = '5500000000000';
+
+  /* ========================================================= */
+
+  var gaCarregado = false;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+
+  /* Carrega o Google Analytics (só depois que a pessoa aceita os cookies) */
+  function carregarGA(){
+    if (gaCarregado || !GA_ID || GA_ID === 'G-XXXXXXXXXX') return;
+    gaCarregado = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+  }
+
+  /* Envia um evento ao GA (só se ele estiver carregado) */
+  function rastrear(nome, params){
+    if (gaCarregado) gtag('event', nome, params || {});
+  }
+
+  /* ----- Banner de cookies ----- */
+  function lerConsentimento(){ try { return localStorage.getItem('consentimento'); } catch(e){ return null; } }
+  function salvarConsentimento(v){ try { localStorage.setItem('consentimento', v); } catch(e){} }
+
+  var banner = document.getElementById('cookie');
+  var escolha = lerConsentimento();
+  if (escolha === 'aceito') { carregarGA(); }
+  else if (escolha !== 'recusado') { banner.style.display = 'flex'; }
+
+  document.getElementById('cookie-ok').onclick = function(){
+    salvarConsentimento('aceito'); banner.style.display = 'none'; carregarGA();
+  };
+  document.getElementById('cookie-no').onclick = function(){
+    salvarConsentimento('recusado'); banner.style.display = 'none';
+  };
+
+  /* ----- WhatsApp ----- */
+  function linkWhats(texto){
+    return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto);
+  }
+
+  var botaoWhats = document.getElementById('cta-whatsapp');
+  botaoWhats.href = linkWhats('Olá! Vim pelo site e quero um orçamento.');
+  botaoWhats.addEventListener('click', function(){ rastrear('clique_whatsapp'); });
+
+  document.getElementById('cta-hero').addEventListener('click', function(){ rastrear('clique_orcamento'); });
+
+  /* Formulário: monta a mensagem e abre o WhatsApp */
+  document.getElementById('form-orcamento').addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = e.target;
+    var dataEvento = f.data.value ? f.data.value.split('-').reverse().join('/') : 'a definir';
+    var texto =
+      'Olá! Vim pelo site e quero um orçamento.\n\n' +
+      '*Nome:* ' + f.nome.value + '\n' +
+      '*Evento:* ' + f.evento.value + '\n' +
+      '*Data:* ' + dataEvento + '\n' +
+      (f.mensagem.value ? '*Detalhes:* ' + f.mensagem.value : '');
+
+    /* Evento de conversão (lead) no GA4 */
+    rastrear('generate_lead', { metodo: 'formulario_whatsapp', tipo_evento: f.evento.value });
+
+    window.open(linkWhats(texto), '_blank');
+  });
+</script>
+</body>
+</html>
